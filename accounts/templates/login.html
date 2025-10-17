@@ -3,10 +3,7 @@
 {% endif %}
 {% if user.is_authenticated %}
 <h2>すでにログインしています。</h2>
-<form action="{% url 'logout/' %}" method="post" name="logout">
-    {% csrf_token %}
-    <button type="submit">Logout</button>
-</form>
+
 {% else %}
 <form method="post">
     {% csrf_token %}
